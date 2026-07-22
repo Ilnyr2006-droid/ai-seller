@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+
+# Runtime state may include customer contacts and Telegram chat data.
+data/app.db
+data/chat-memory.json
+data/leads.json
+data/order-sessions.json
+data/telegram-relay.json
+
+# Local backups and unrelated embedded projects.
+*.bak-*
+free-claude-code/
+New project/
